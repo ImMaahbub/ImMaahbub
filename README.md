@@ -1,16 +1,24 @@
-## Hi there 👋
+# Md Mahbubul Alam
 
-<!--
-**ImMaahbub/ImMaahbub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS in Information Systems (major in Cybersecurity), College of Business Administration, Central Michigan University, Mount Pleasant, Michigan, USA.
 
-Here are some ideas to get you started:
+Research: AI-driven cyber threat detection and mitigation for U.S. critical infrastructure — Communications (lead) and IT/cloud (co-lead).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Proposed endeavour: develop AI-driven cybersecurity tools that help detect threats and protect U.S. critical infrastructure.
+
+- ORCID: https://orcid.org/0009-0008-8549-7496
+- LinkedIn: https://www.linkedin.com/in/immahbub/
+- Email (research): mahbubb@icloud.com
+- Memberships: IEEE, ISACA, NANOG
+- Certifications: CCIE Enterprise Infrastructure #61486, CCNP Enterprise Core, CCNP Data Center, CCNA, JNCIA-SEC, Fortinet NSE 1-3
+- Background: 10+ years in ISP / IP-core / data-center network engineering before graduate research at CMU
+- Peer reviewer: cybersecurity and information systems journals
+
+## Code for papers
+- [ai-driven-predictive-cybersecurity](https://github.com/ImMaahbub/ai-driven-predictive-cybersecurity) — IEEE AISS 2026, Paper #40233 (accepted). Pre-attack threat warning for U.S. critical infrastructure, median lead time 36 hours.
+
+## Selected publications
+- AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure. Frontiers in Computer Science and Artificial Intelligence 5(12), 90-95, 2026. DOI: 10.32996/fcsai.2026.5.12.7
+- Hybrid cybersecurity / multi-cloud paper. FCSAI 5(9), 59-66, 2026. DOI: 10.32996/fcsai.2026.5.9.3
+- The $12.5 Billion Lesson (cybercrime). JCSTS 6(4), 184-188, 2024. DOI: 10.32996/jcsts.2024.6.4.19
+- IEEE AISS 2026 (Paper #40233) and IEEE ICNGN 2026 (Paper #297): accepted, presentation December 2026. Not yet in IEEE Xplore.
