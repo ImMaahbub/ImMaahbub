@@ -17,6 +17,7 @@ Proposed endeavour: develop AI-driven cybersecurity tools that help detect threa
 ## Code for papers
 - [ai-driven-predictive-cybersecurity](https://github.com/ImMaahbub/ai-driven-predictive-cybersecurity) — IEEE AISS 2026, Paper #40233 (accepted). Pre-attack threat warning for U.S. critical infrastructure, median lead time 36 hours.
 - [realtime-ai-detection-mitigation](https://github.com/ImMaahbub/realtime-ai-detection-mitigation) — IEEE ICNGN 2026, Paper #297 (accepted). In-flight DDoS and anomalous-flow detection and mitigation, F1 98.77%.
+- [silicon-root-of-trust-iot](https://github.com/ImMaahbub/silicon-root-of-trust-iot) — Hardware-attested security for semiconductor-based IoT: PUF authentication, AI detection, agentic response.
 
 ## Selected publications
 - AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure. Frontiers in Computer Science and Artificial Intelligence 5(12), 90-95, 2026. DOI: 10.32996/fcsai.2026.5.12.7
