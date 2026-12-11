@@ -20,7 +20,7 @@ Proposed endeavour: develop AI-driven cybersecurity tools that help detect threa
 - [silicon-root-of-trust-iot](https://github.com/ImMaahbub/silicon-root-of-trust-iot) — Hardware-attested security for semiconductor-based IoT: PUF authentication, AI detection, agentic response.
 
 ## Selected publications
-- AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure. Frontiers in Computer Science and Artificial Intelligence 5(12), 90-95, 2026. DOI: 10.32996/fcsai.2026.5.12.7
-- Hybrid cybersecurity / multi-cloud paper. FCSAI 5(9), 59-66, 2026. DOI: 10.32996/fcsai.2026.5.9.3
-- The $12.5 Billion Lesson (cybercrime). JCSTS 6(4), 184-188, 2024. DOI: 10.32996/jcsts.2024.6.4.19
+- AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure. Frontiers in Computer Science and Artificial Intelligence 5(12), 90–95, 2026. DOI: [10.32996/fcsai.2026.5.12.7](https://doi.org/10.32996/fcsai.2026.5.12.7)
+- Hybrid Cybersecurity: AI Models for Predicting Threats Across Multi-Cloud for U.S. Business Environment. Frontiers in Computer Science and Artificial Intelligence 5(9), 59–66, 2026. DOI: [10.32996/fcsai.2026.5.9.3](https://doi.org/10.32996/fcsai.2026.5.9.3)
+- The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses. Journal of Computer Science and Technology Studies 6(4), 184–188, 2024. DOI: [10.32996/jcsts.2024.6.4.19](https://doi.org/10.32996/jcsts.2024.6.4.19)
 - IEEE AISS 2026 (Paper #40233) and IEEE ICNGN 2026 (Paper #297): accepted, presentation December 2026. Not yet in IEEE Xplore.
